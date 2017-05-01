@@ -19,16 +19,16 @@ And here you can find the lecture 1 [video](https://www.youtube.com/watch?v=Fmkr
 
 Most tasks just require the code to be copied, adjusted and pushed to a new repository. Later the code also will be deployed to heroku. You can see the code in my [repository](https://github.com/hoechp/webengineering-2017). The slides and video give a brief walkthrough through most of the issues. The only exception is task #4: 'HTTP', where you have to answer a few simple questions, to show that you understand basic principles of HTTP.
 
-Questions and answers of the task 'HTTP':
+## Questions and answers of the task 'HTTP':
 
-- What is HTTP?
+### What is HTTP?
 > The Hypertext Transfer Protocol (HTTP) is an application protocol for distributed, collaborative, and hypermedia information systems. HTTP is the foundation of data communication for the World Wide Web. Hypertext is structured text that uses logical links (hyperlinks) between nodes containing text. HTTP is the protocol to exchange or transfer hypertext.
 
 Source: [Wikipedia](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol)
-- How can you see what data is transferred between your browser and the server?
+### How can you see what data is transferred between your browser and the server?
 
 For example with plugins like postman or in the browser debugger (usually F12 -> network tab).
-- What types of HTTP verbs exist?
+### What types of HTTP verbs exist?
 
 | HTTP request method (or 'verb') | description  |
 |---|---|
@@ -44,7 +44,7 @@ For example with plugins like postman or in the browser debugger (usually F12 ->
 
 Source: [MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods)
 
-- What HTTP status groups exist?
+### What HTTP status groups exist?
 
 | HTTP status group | description |
 |---|---|
