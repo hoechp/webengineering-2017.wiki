@@ -3,7 +3,7 @@
 ## Further information
 
 Here you can see the lecture 1 [slides](https://github.com/micromata/webengineering-2017/blob/master/slides/2017-04-24-webengineering.pdf). 
-And here you fin the lecture 1 [video](https://www.youtube.com/watch?v=FmkrTbNu9yc).
+And here you can find the lecture 1 [video](https://www.youtube.com/watch?v=FmkrTbNu9yc).
 
 ## Tasks
 
@@ -17,7 +17,7 @@ And here you fin the lecture 1 [video](https://www.youtube.com/watch?v=FmkrTbNu9
 8. Delete posts
 9. Deploy to heroku
 
-Most tasks just require the code to be copied, adjusted and pushed to a new repository. Later the code also will be deployed to heroku. You can see the code in my [repository](https://github.com/hoechp/webengineering-2017). The only exception is task #4: 'HTTP', where you have to answer a few simple questions, to show that you understand basic principles of HTTP.
+Most tasks just require the code to be copied, adjusted and pushed to a new repository. Later the code also will be deployed to heroku. You can see the code in my [repository](https://github.com/hoechp/webengineering-2017). The slides and video give a brief walkthrough through most of the issues. The only exception is task #4: 'HTTP', where you have to answer a few simple questions, to show that you understand basic principles of HTTP.
 
 Questions and answers of the task 'HTTP':
 
