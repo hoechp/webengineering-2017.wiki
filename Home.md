@@ -9,3 +9,4 @@ For further information, see [the official repository on github](https://github.
 ## Exercises
 
 - [Exercise 1](https://github.com/hoechp/webengineering-2017/wiki/Exercise-1)
+- [Exercise 2](https://github.com/hoechp/webengineering-2017/wiki/Exercise-2)
